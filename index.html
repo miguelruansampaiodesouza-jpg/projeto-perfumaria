@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumaria Luxo</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">L'Élixir</div>
+        <button id="theme-toggle" class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </header>
+
+    <section class="hero-section">
+        <div id="canvas-3d-container"></div>
+        <h1 class="title-animated">Perfumaria <span>Seu Nome</span></h1>
+    </section>
+
+    <!-- Slider Ajustado -->
+    <section class="slider-section">
+        <div class="slider-container">
+            <div class="slider-wrapper" id="slider-wrapper">
+                <div class="slide">
+                    <img src="imagem/perfume1.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541643600914-78b084683601?w=800';" alt="Perfume luxo 1">
+                </div>
+                <div class="slide">
+                    <img src="imagem/perfume2.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800';" alt="Perfume luxo 2">
+                </div>
+                <div class="slide">
+                    <img src="imagem/perfume3.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800';" alt="Perfume luxo 3">
+                </div>
+                <div class="slide">
+                    <!-- CORRIGIDO: pasta imagem1 ajustada para imagem/ -->
+                    <img src="imagem/perfume4.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=800';" alt="Perfume luxo 4">
+                </div>
+            </div>
+            <button class="slider-btn prev" id="prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-btn next" id="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Cards com Imagens e Fallbacks Otimizados -->
+    <section class="products-section">
+        <h2 class="section-title">Coleção Exclusiva</h2>
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume1.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541643600914-78b084683601?w=500';" alt="Perfume Royal">
+                </div>
+                <h3>Royal Essence</h3>
+                <p class="price">R$ 450,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume2.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500';" alt="Perfume Midnight">
+                </div>
+                <h3>Midnight Bloom</h3>
+                <p class="price">R$ 380,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume3.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=500';" alt="Perfume Velvet">
+                </div>
+                <h3>Velvet Rose</h3>
+                <p class="price">R$ 520,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume4.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=500';" alt="Perfume Ocean">
+                </div>
+                <h3>Ocean Breeze</h3>
+                <p class="price">R$ 310,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume5.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500';" alt="Perfume Golden">
+                </div>
+                <h3>Golden Oud</h3>
+                <p class="price">R$ 680,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume6.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=500';" alt="Perfume Crystal">
+                </div>
+                <h3>Crystal Citrus</h3>
+                <p class="price">R$ 290,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume7.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=500';" alt="Perfume Solar">
+                </div>
+                <h3>Solar Nectar</h3>
+                <p class="price">R$ 410,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="imagem/perfume8.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1557170334-a9632e77c6e4?w=500';" alt="Perfume Noir">
+                </div>
+                <h3>Noir Intense</h3>
+                <p class="price">R$ 490,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <a href="https://wa.me/5500000000000" class="whatsapp-btn" target="_blank" aria-label="Contato via WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" class="social-icon facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Perfumaria Seu Nome. Todos os direitos reservados.</p>
+    </footer>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
